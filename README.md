@@ -51,6 +51,11 @@ Previous records are preserved even after closing the program. The CSV file can 
 <img width="372" height="594" alt="Screenshot 2026-11-29 at 2 02 51 PM" src="https://github.com/user-attachments/assets/59192ddc-af7e-4367-a219-5befdf0c6d46" />
 <img width="1071" height="93" alt="Screenshot 2026-11-29 at 2 03 59 PM" src="https://github.com/user-attachments/assets/103df051-b111-44de-837e-141ef429ba80" />
 
+## Video Demonstration
+
+[Watch the Car Hauling Profit Calculator Demo](https://drive.google.com/file/d/137s8F8LZuff06dzLVrRNZJNHzIngZXuN/view?usp=sharing)
+
+
 
 ## What I Learned
 
@@ -78,3 +83,5 @@ This project helped me apply programming concepts from my computer science cours
 - String Streams
 - Makefile
 - VS Code
+
+
